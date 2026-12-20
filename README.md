@@ -16,7 +16,7 @@ I build hands-on IT and cybersecurity labs focused on identity and access manage
 
 ## Career Experience
 
-In my career, I’ve coordinated work across teams, kept records accurate and followed up when priorities changed. I bring those habits to my IT labs: I document what happened, check the result and make it clear what to do next. That’s how I approached reviewing access in Entra ID, investigating sign-in events in Splunk and documenting a ticket from intake to resolution in osTicket.
+When work gets held up, I get clear on what’s blocking it, who owns the next step and what needs to happen to move it forward. That’s how I approach troubleshooting in my IT labs too.
 
 ---
 
