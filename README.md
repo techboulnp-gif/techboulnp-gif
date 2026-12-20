@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🚀 Art Johnson
-## Aspiring IT Professional
+## IT & Cybersecurity | Microsoft Entra ID, Active Directory & Splunk
 
 </div>
 
@@ -11,9 +11,8 @@
 
 I am a detail oriented professional transitioning from **Logistics & Transportation Management** to **Cybersecurity & IT**. With a background in supply chain optimization and team leadership, I'm now channeling that discipline and analytical mindset into building a career as a **IT Professional**.
 
-Currently pursuing:
-- 🎓 **Google Cybersecurity Professional Certificate**
-- 🎓 **CompTIA Security+ Certification** (Studying)
+- 🎓 **Completed:** Google Cybersecurity Professional Certificate
+- 🎓 **In progress:** CompTIA Security+ preparation
 
 My logistics experience has taught me the importance of **process optimization**, **risk management**, and **attention to detail** all critical skills in cybersecurity. Now I'm applying these strengths to threat analysis, network security, and incident response.
 
@@ -71,7 +70,7 @@ My logistics experience has taught me the importance of **process optimization**
 
 ## 📈 Learning Path
 
-Google Cybersecurity Certificate → CompTIA Security+ → CompTIA Network+ → CompTIA CCNA → Advanced Security Operations
+Google Cybersecurity Professional Certificate (completed) → CompTIA Security+ → CompTIA Network+ → CompTIA CCNA → Advanced Security Operations
 
 ---
 
