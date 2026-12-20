@@ -9,7 +9,7 @@
 
 ## 👋 Who Am I?
 
-I am a detail oriented professional transitioning from **Logistics & Transportation Management** to **Cybersecurity & IT**. With a background in supply chain optimization and team leadership, I'm now channeling that discipline and analytical mindset into building a career as a **IT Professional**.
+I build hands-on IT and cybersecurity labs focused on identity and access management, security monitoring and IT support. My projects document how I configured hybrid identity in Microsoft Entra ID, managed users in Active Directory and investigated alerts in Splunk.
 
 - 🎓 **Completed:** Google Cybersecurity Professional Certificate
 - 🎓 **In progress:** CompTIA Security+ preparation
@@ -35,7 +35,7 @@ My logistics experience has taught me the importance of **process optimization**
 
 | **Project** | **Description** |
 |---|---|
-| 🔐 [Active Directory Home Lab](https://github.com/techboulnp-gif/Active-Directory-Home-Lab) | Enterprise User Management Simulation - Windows Server 2019 Domain Controller with 1,000+ mock users |
+| 🔐 [Active Directory Home Lab](https://github.com/techboulnp-gif/Active-Directory-Home-Lab) | Enterprise user management simulation with a Windows Server 2022 domain controller and simulated accounts |
 | 🗺️ [Azure-Cloud-Governance-Lab](https://github.com/techboulnp-gif/Azure-Cloud-Governance-Lab) | To establish a secure administrative framework using Role-Based Access Control (RBAC), manage identities via Security Groups, and prepare the tenant for advanced security policies.
 | 🔗 [Azure-Hybrid-Identity-Lab](https://github.com/techboulnp-gif/Azure-Hybrid-Identity-Lab) | A hands on laboratory demonstrating the synchronization of an On-Premise Active Directory environment with Microsoft Entra ID (Azure AD) using Azure AD Connect.
 | 🛡️ [Splunk-SOC-Lab](https://github.com/techboulnp-gif/Splunk-SOC-Lab) | A hands on cybersecurity lab simulating brute force attacks on Windows endpoints and monitoring detections using Splunk Enterprise.
@@ -53,7 +53,6 @@ My logistics experience has taught me the importance of **process optimization**
 
 - 💼 **LinkedIn:** www.linkedin.com/in/art-johnson-103904391
 - 📧 **Email:** artjohnson27@gmail.com
-- 🎥 **YouTube Demos:** [Watch My Project Walkthroughs](https://youtube.com/yourprofile)
 - 🐙 **GitHub:** [techboulnp-gif](https://github.com/techboulnp-gif)
 
 ---
