@@ -1,24 +1,26 @@
 <div align="center">
 
-# 🚀 Art Johnson
+# Art Johnson
 ## IT & Cybersecurity | Microsoft Entra ID, Active Directory & Splunk
 
 </div>
 
 ---
 
-## 👋 Who Am I?
+## About Me
 
 I build hands-on IT and cybersecurity labs focused on identity and access management, security monitoring and IT support. My projects document how I configured hybrid identity in Microsoft Entra ID, managed users in Active Directory and investigated alerts in Splunk.
 
-- 🎓 **Completed:** Google Cybersecurity Professional Certificate
-- 🎓 **In progress:** CompTIA Security+ preparation
+- **Completed:** Google Cybersecurity Professional Certificate
+- **In progress:** CompTIA Security+ preparation
 
-My logistics experience has taught me the importance of **process optimization**, **risk management**, and **attention to detail** all critical skills in cybersecurity. Now I'm applying these strengths to threat analysis, network security, and incident response.
+## Career Experience
+
+In my career, I’ve coordinated work across teams, kept records accurate and followed up when priorities changed. I bring those habits to my IT labs: I document what happened, check the result and make it clear what to do next. That’s how I approached reviewing access in Entra ID, investigating sign-in events in Splunk and documenting a ticket from intake to resolution in osTicket.
 
 ---
 
-## 🛠️ Tech Stack & Tools
+## Tech Stack & Tools
 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -31,43 +33,43 @@ My logistics experience has taught me the importance of **process optimization**
 
 ---
 
-## 📂 Featured Projects
+## Featured Projects
 
 | **Project** | **Description** |
 |---|---|
-| 🔐 [Active Directory Home Lab](https://github.com/techboulnp-gif/Active-Directory-Home-Lab) | Enterprise user management simulation with a Windows Server 2022 domain controller and simulated accounts |
-| 🗺️ [Azure-Cloud-Governance-Lab](https://github.com/techboulnp-gif/Azure-Cloud-Governance-Lab) | To establish a secure administrative framework using Role-Based Access Control (RBAC), manage identities via Security Groups, and prepare the tenant for advanced security policies.
-| 🔗 [Azure-Hybrid-Identity-Lab](https://github.com/techboulnp-gif/Azure-Hybrid-Identity-Lab) | A hands on laboratory demonstrating the synchronization of an On-Premise Active Directory environment with Microsoft Entra ID (Azure AD) using Azure AD Connect.
-| 🛡️ [Splunk-SOC-Lab](https://github.com/techboulnp-gif/Splunk-SOC-Lab) | A hands on cybersecurity lab simulating brute force attacks on Windows endpoints and monitoring detections using Splunk Enterprise.
-| 🎫 [osTicket-Lab](https://github.com/techboulnp-gif/osTicket-Lab) | Installing osTicket , creating a ticket, assigning a ticket, resolving, responding and closing out a ticket.
+| [Active Directory Home Lab](https://github.com/techboulnp-gif/Active-Directory-Home-Lab) | Enterprise user management simulation with a Windows Server 2022 domain controller and simulated accounts |
+| [Azure-Cloud-Governance-Lab](https://github.com/techboulnp-gif/Azure-Cloud-Governance-Lab) | To establish a secure administrative framework using Role-Based Access Control (RBAC), manage identities via Security Groups, and prepare the tenant for advanced security policies.
+| [Azure-Hybrid-Identity-Lab](https://github.com/techboulnp-gif/Azure-Hybrid-Identity-Lab) | A hands on laboratory demonstrating the synchronization of an On-Premise Active Directory environment with Microsoft Entra ID (Azure AD) using Azure AD Connect.
+| [Splunk-SOC-Lab](https://github.com/techboulnp-gif/Splunk-SOC-Lab) | A hands on cybersecurity lab simulating brute force attacks on Windows endpoints and monitoring detections using Splunk Enterprise.
+| [osTicket-Lab](https://github.com/techboulnp-gif/osTicket-Lab) | Installing osTicket , creating a ticket, assigning a ticket, resolving, responding and closing out a ticket.
 
 ---
 
-## 📊 GitHub Statistics
+## GitHub Statistics
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=techboulnp-gif&show_icons=true&theme=dark)
 
 ---
 
-## 🔗 Connect With Me
+## Connect With Me
 
-- 💼 **LinkedIn:** www.linkedin.com/in/art-johnson-103904391
-- 📧 **Email:** artjohnson27@gmail.com
-- 🐙 **GitHub:** [techboulnp-gif](https://github.com/techboulnp-gif)
-
----
-
-## 🎯 Current Focus
-
-- ✅ Mastering Active Directory and Group Policy Management
-- ✅ Building expertise in SIEM tools (Azure Sentinel, Splunk)
-- ✅ Developing Python scripts for security automation
-- ✅ Preparing for CompTIA Security+ certification
-- ✅ Expanding knowledge in network protocols and Linux system administration
+- **LinkedIn:** www.linkedin.com/in/art-johnson-103904391
+- **Email:** artjohnson27@gmail.com
+- **GitHub:** [techboulnp-gif](https://github.com/techboulnp-gif)
 
 ---
 
-## 📈 Learning Path
+## Current Focus
+
+- Mastering Active Directory and Group Policy Management
+- Building expertise in SIEM tools (Azure Sentinel, Splunk)
+- Developing Python scripts for security automation
+- Preparing for CompTIA Security+ certification
+- Expanding knowledge in network protocols and Linux system administration
+
+---
+
+## Learning Path
 
 Google Cybersecurity Professional Certificate (completed) → CompTIA Security+ → CompTIA Network+ → CompTIA CCNA → Advanced Security Operations
 
@@ -75,6 +77,6 @@ Google Cybersecurity Professional Certificate (completed) → CompTIA Security+ 
 
 <div align="center">
 
-**Thanks for visiting! Feel free to explore my repositories and reach out if you'd like to collaborate.** 🙌
+**Thanks for visiting! Feel free to explore my repositories and reach out if you'd like to collaborate.**
 
 </div>
